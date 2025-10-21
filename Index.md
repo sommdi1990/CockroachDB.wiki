@@ -9,6 +9,8 @@
 - [راهنمای استفاده](Usage-Guide) - دستورات و پرس و جوها
 - [راهنمای نگهداری](Maintenance-Guide) - نگهداری و مانیتورینگ
 - [راهنمای نصب](Installation-Guide) - نصب و راه‌اندازی
+- [راهنمای مانیتورینگ](Monitoring-Guide) - مانیتورینگ کامل با Prometheus و Grafana
+- [مثال‌های عملی مانیتورینگ](Practical-Monitoring-Examples) - مثال‌های کاربردی و پیشرفته
 
 ## خلاصه‌ها
 - [خلاصه پروژه](Project-Summary) - توضیحات کلی پروژه

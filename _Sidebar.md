@@ -12,6 +12,8 @@
 - [راهنمای استفاده](Usage-Guide)
 - [راهنمای نگهداری](Maintenance-Guide)
 - [راهنمای نصب](Installation-Guide)
+- [راهنمای مانیتورینگ](Monitoring-Guide)
+- [مثال‌های عملی مانیتورینگ](Practical-Monitoring-Examples)
 
 ## خلاصه‌ها
 - [خلاصه پروژه](Project-Summary)
